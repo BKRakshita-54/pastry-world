@@ -4,20 +4,9 @@
 <head>
     <title>All Orders</title>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
-    <?php
-    $host = "localhost";
-    $user = "root";
-    $pass = "";
-        $dbname = "cake_app_db";
 
-    $conn = mysqli_connect($host, $user, $pass, $dbname);
-
-if (!$conn) {
-    die("Connection Failed: " . mysqli_connect_error());
-}
-?>
 <?php
-
+require "config.php";
 $result = mysqli_query($conn, "SELECT * FROM cake_orders");
 ?>
 </head>

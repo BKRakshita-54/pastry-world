@@ -23,23 +23,14 @@
         }
     </style>
 	<?php
-$host = "localhost";
-$user = "root";
-$pass = "";
-$dbname = "cake_app_db";
-
-$conn = mysqli_connect($host, $user, $pass, $dbname);
-
-if (!$conn) {
-    die("Connection Failed: " . mysqli_connect_error());
-}
-?>
+    require "config.php";
+    ?>
 
 </head>
 
 <body>
 
-<!-- NAVBAR -->
+
 <nav class="navbar navbar-expand-lg">
     <div class="container-fluid">
         <a class="navbar-brand text-white fw-bold fs-4">
@@ -48,7 +39,7 @@ if (!$conn) {
     </div>
 </nav>
 
-<!-- MAIN FORM -->
+
 <div class="container mt-5">
 
     <div class="card p-4 shadow-lg mx-auto" style="max-width:650px;">
@@ -114,7 +105,7 @@ if (!$conn) {
     </div>
 </div>
 
-<!-- jQuery Validation + Animation -->
+
 <script>
     $("#orderForm").on("submit", function(e){
         if ($("input[name='name']").val().trim() === "" ||
@@ -127,7 +118,7 @@ if (!$conn) {
         }
     });
 
-    // fade-in animation
+
     $(".card").hide().fadeIn(800);
 </script>
 
